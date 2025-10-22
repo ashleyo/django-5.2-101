@@ -1,13 +1,11 @@
+{% extends "site_base.html" %}
 {% load static %}
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
 
-    <link rel='stylesheet' href="{% static 'polls/style.css' %}"
-</head>
-<body>
+{% block title %}Index{% endblock title %}
+
+{% block page_header %}<h1>Polls Index</h1>{% endblock page_header %}
+
+{% block content %}
 
    {% if latest_question_list %}
     <ul>
@@ -19,7 +17,5 @@
     <p>No polls are available.</p>
     {% endif %} 
 
-</body>
-</html>
-
+{% endblock content %}
 
