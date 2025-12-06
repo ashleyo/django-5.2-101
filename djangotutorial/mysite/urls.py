@@ -22,6 +22,7 @@ urlpatterns = [
     path("polls/", include("polls.urls")),
     path("accounts/", include("django.contrib.auth.urls")),
     path('admin/', admin.site.urls),
+    path('', include('landing.urls')),
 ]
 
 urlpatterns += debug_toolbar_urls()

@@ -1,0 +1,17 @@
+{% extends "site_base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock title %}
+
+{% block page_header %}<h1>Home Page</h1>{% endblock page_header %}
+
+{% block content %}
+
+      {% if user.is_authenticated %}
+      <span>Hello, {{ user.username }}</span>
+      <span><a class="mx-2 btn btn-secondary href="{% url 'logout' %}">Log Out</a></span>
+      {% else %}
+      <a class="mx-2 btn btn-primary" href="{% url 'login' %}">Log In</a>
+      {% endif %}
+
+{% endblock content %}
